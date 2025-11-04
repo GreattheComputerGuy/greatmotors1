@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GREATMotors — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=120&q=60" alt="logo">
+      <span>GREATMotors</span>
+    </a>
+
+    <nav class="nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+
+      <div class="menu" tabindex="0">
+        <button class="menu-btn">Explore ▾</button>
+        <div class="dropdown" role="menu">
+          <a href="#">Vehicle</a>
+          <a href="#">Design</a>
+          <a href="#">VIP</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search site-search" role="search">
+        <input type="search" placeholder="Search site..." aria-label="Search">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <a class="btn secondary" href="products.html">Browse Inventory</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero container">
+    <div class="hero-left">
+      <h1>Wagwan! Find your dream car — driven by passion.</h1>
+      <p>Stylish, powerful, and built to impress. If you're looking for the best any car can give? Browse our curated collection of luxury and performance vehicles.</p>
+      <div class="hero-cta">
+        <a href="products.html" class="btn">Browse</a>
+        <a href="#listings" class="btn secondary">See listings</a>
+      </div>
+      <div style="margin-top:18px;color:var(--muted);font-size:14px">Search by model, price range, or popularity — filtering available below.</div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-car">
+        <img src="images/Dodge_Explore_With_Partha.jpg" alt="featured car" class="img-popup">
+      </div>
+    </div>
+  </section>
+
+  <section id="listings" class="section container">
+    <div class="section-head">
+      <h2>Car listings</h2>
+      <div class="filters">
+        <input id="filter-model" class="select" placeholder="Model (e.g. Dodge)">
+        <input id="filter-max" class="select" placeholder="Max price (NGR)">
+        <button id="apply-filter" class="btn" >Apply</button>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <article class="car-card" data-name="Ferrari F8" data-model="Ferrari" data-price="280000">
+        <img src="images/ferrari 1.jpg" alt="Ferrari" class="img-popup">
+        <div>
+          <h3>Ferrari F8</h3>
+          <div class="car-meta"><div class="small">Sport · 2021</div><div class="price">₦489,000,000</div></div>
+          <p class="small">A mid-engined V8 supercar — explosive acceleration with Italian craftsmanship.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn buy-btn">Buy</button>
+          <a class="btn secondary" href="products.html">View</a>
+        </div>
+      </article>
+
+      <article class="car-card" data-name="Tesla Model S" data-model="Tesla" data-price="89000">
+        <img src="images/tesla 2.jpg" alt="Tesla" class="img-popup">
+        <div>
+          <h3>Tesla Model S</h3>
+          <div class="car-meta"><div class="small">Electric · 2023</div><div class="price">₦137,700,000</div></div>
+          <p class="small">Long range, instant torque, and a refined tech-forward cabin.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn buy-btn">Buy</button>
+          <a class="btn secondary" href="products.html">View</a>
+        </div>
+      </article>
+
+      <article class="car-card" data-name="Mercedes C-Class" data-model="Mercedes" data-price="42000">
+        <img src="images/mercedes.jpg" alt="Mercedes" class="img-popup">
+        <div>
+          <h3>Mercedes C-Class</h3>
+          <div class="car-meta"><div class="small">Sedan · 2020</div><div class="price">₦4,800,000</div></div>
+          <p class="small">Luxurious interior and composed ride quality for everyday comfort.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn buy-btn">Buy</button>
+          <a class="btn secondary" href="products.html">View</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <h2>Testimonials</h2>
+      <div class="small">What our clients say</div>
+    </div>
+    <div class="testimonials">
+      <div class="testimonial">
+        <p>"Great service and fast delivery. The car looked even better in person."</p>
+        <strong>— Batman B.</strong>
+      </div>
+      <div class="testimonial">
+        <p>"Amazing selection and helpful staff. Financing was simple and transparent."</p>
+        <strong>— Superman S.</strong>
+      </div>
+      <div class="testimonial">
+        <p>"I love my Model S — smooth, powerful, and the team supported me from start to finish."</p>
+        <strong>— G. Greenlantern</strong>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>Contact</h3>
+      <div class="small">1436 Auto Street, Nasarawa • +234 836 125 566</div>
+      <div class="small" style="margin-top:8px">support@greatmotors.example</div>
+    </div>
+    <div>
+      <h3>Follow</h3>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <a href="#" class="small">Terms &amp; Conditions</a><br>
+      <a href="#" class="small">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="container copyright">© <span id="year"></span> GREATMotors. All rights reserved.</div>
+</footer>
+
+<div id="image-modal" class="modal" aria-hidden="true">
+  <div class="modal-body">
+    <button class="close-modal" style="float:right;padding:8px;border:0;background:none;font-size:18px">✕</button>
+    <img src="" alt="preview">
+  </div>
+</div>
+
+<div id="purchase-toast" class="purchase-toast" aria-live="polite">
+  <div style="display:flex;align-items:center;gap:10px">
+    <strong>✓</strong>
+  </div>
+  <div>
+    <div class="t-text">Purchased</div>
+    <div class="small">Thanks for your order!</div>
+  </div>
+</div>
+
+<button id="back-top" class="back-top" title="Back to top" style="display:none">↑</button>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<script src="script.js"></script>
+</body>
+</html>

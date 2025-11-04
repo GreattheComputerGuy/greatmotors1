@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AutoLux — Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=120&q=60" alt="logo">
+      <span>GREATMotors</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <div class="menu" tabindex="0">
+        <button class="menu-btn">Explore ▾</button>
+        <div class="dropdown">
+          <a href="#">Vehicle</a>
+          <a href="#">Design</a>
+          <a href="#">VIP</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <form class="search site-search" role="search">
+        <input type="search" placeholder="Search site...">
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section container">
+    <div class="section-head">
+      <h2>Products</h2>
+      <div style="display:flex;gap:12px;align-items:center">
+        <input id="product-search" placeholder="Search products..." class="select">
+        <input id="filter-model" class="select" placeholder="Model">
+        <input id="filter-max" class="select" placeholder="Max price">
+        <button id="apply-filter" class="btn">Apply</button>
+      </div>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card" data-name="Ferrari F8" data-price="280000" data-popularity="9" data-rating="4.9">
+        <img src="images/ferrari 1.jpg" alt="Ferrari" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Ferrari F8</h3>
+        <div class="meta"><div class="price">₦489,600,000</div><div class="small">Popular: 9</div></div>
+        <div class="small">Rating: <span class="rating">4.9</span> ★ (120 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Tesla Model S" data-price="89000" data-popularity="8" data-rating="4.8">
+        <img src="images/tesla 2.jpg" alt="Tesla" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Tesla Model S</h3>
+        <div class="meta"><div class="price">₦137,700,000</div><div class="small">Popular: 8</div></div>
+        <div class="small">Rating: <span class="rating">4.8</span> ★ (310 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Mercedes C-Class" data-price="42000" data-popularity="7" data-rating="4.5">
+        <img src="images/mercedes.jpg" alt="Mercedes" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Mercedes C-Class</h3>
+        <div class="meta"><div class="price">₦4,800,000</div><div class="small">Popular: 7</div></div>
+        <div class="small">Rating: <span class="rating">4.5</span> ★ (89 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="BMW M3" data-price="75000" data-popularity="8" data-rating="4.7">
+        <img src="images/bmw.jpg" alt="BMW" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>BMW M3</h3>
+        <div class="meta"><div class="price">₦180,000,000</div><div class="small">Popular: 8</div></div>
+        <div class="small">Rating: <span class="rating">4.7</span> ★ (201 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Audi R8" data-price="170000" data-popularity="8" data-rating="4.8">
+        <img src="images/Audi R8 GT 🤍.jpg" alt="Audi" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Audi R8</h3>
+        <div class="meta"><div class="price">₦230,000,000</div><div class="small">Popular: 8</div></div>
+        <div class="small">Rating: <span class="rating">4.8</span> ★ (112 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Porsche 911" data-price="125000" data-popularity="9" data-rating="4.9">
+        <img src="images/porcshe.jpg" alt="Porsche" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Porsche 911</h3>
+        <div class="meta"><div class="price">₦36,000,000</div><div class="small">Popular: 9</div></div>
+        <div class="small">Rating: <span class="rating">4.9</span> ★ (410 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Range Rover" data-price="98000" data-popularity="7" data-rating="4.6">
+        <img src="images/Range Rover.jpg" alt="Range Rover" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Range Rover</h3>
+        <div class="meta"><div class="price">₦30,000,000</div><div class="small">Popular: 7</div></div>
+        <div class="small">Rating: <span class="rating">4.6</span> ★ (220 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Lamborghini Huracan" data-price="210000" data-popularity="9" data-rating="4.9">
+        <img src="images/lambo.jpg" alt="Lambo" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Lamborghini Huracan</h3>
+        <div class="meta"><div class="price">₦600,000,000</div><div class="small">Popular: 9</div></div>
+        <div class="small">Rating: <span class="rating">4.9</span> ★ (78 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Hyundai Sonata" data-price="25000" data-popularity="6" data-rating="4.2">
+        <img src="images/hyundai.jpg" alt="Sonata" style="border-radius:8px;height:140px;object-fit:cover" class="img-popup">
+        <h3>Hyundai Sonata</h3>
+        <div class="meta"><div class="price">₦40,000,000</div><div class="small">Popular: 6</div></div>
+        <div class="small">Rating: <span class="rating">4.2</span> ★ (99 reviews)</div>
+        <div style="display:flex;gap:8px;margin-top:6px">
+          <button class="btn buy-btn">Buy</button>
+          <button class="btn secondary">Details</button>
+        </div>
+      </article>
+    </div>
+
+    <section style="margin-top:24px">
+      <h3>Related Products</h3>
+      <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+        <a href="#" class="btn secondary">Performance Upgrades</a>
+        <a href="#" class="btn secondary">Warranty Packs</a>
+        <a href="#" class="btn secondary">Lease Options</a>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>Contact</h3>
+      <div class="small">1436 Auto Street, Nasarawa • +234 836 125 566</div>
+      <div class="small" style="margin-top:8px">support@greatmotors.example</div>
+    </div>
+    <div>
+      <h3>Follow</h3>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <a href="#" class="small">Terms &amp; Conditions</a><br>
+      <a href="#" class="small">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="container copyright">© <span id="year"></span> GREATMotors. All rights reserved.</div>
+</footer>
+
+<div id="image-modal" class="modal" aria-hidden="true">
+  <div class="modal-body">
+    <button class="close-modal" style="float:right;padding:8px;border:0;background:none;font-size:18px">✕</button>
+    <img src="" alt="preview">
+  </div>
+</div>
+
+<div id="purchase-toast" class="purchase-toast">
+  <div style="display:flex;align-items:center;gap:10px">
+    <strong>✓</strong>
+  </div>
+  <div>
+    <div class="t-text">Purchased</div>
+    <div class="small">Thanks for your order!</div>
+  </div>
+</div>
+
+<button id="back-top" class="back-top" title="Back to top" style="display:none">↑</button>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<script src="script.js"></script>
+</body>
+</html>
